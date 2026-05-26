@@ -1,0 +1,10 @@
+SOCFPGA BOARD
+M:	Tien Fong Chee <tien.fong.chee@intel.com>
+M:	Tanmay Kathpalia <tanmay.kathpalia@intel.com>
+M:	Jit Loon Lim <jit.loon.lim@intel.com>
+M:	Dinesh Maniyam <dinesh.maniyam@intel.com>
+S:	Maintained
+F:	board/terasic/agilex5-comet-a13/
+F:	include/configs/socfpga_agilex5_comet_a13.h
+F:	configs/socfpga_agilex5_comet_a13_defconfig
+F:	configs/socfpga_agilex5_nand2_defconfig
