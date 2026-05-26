@@ -102,6 +102,8 @@
 	vmmc-supply = <&sd_emmc_power>;
 	max-frequency = <200000000>;
 	no-1-8-v;
+	sdhci-caps = <0x00000000 0x00000000>;
+	sdhci-caps-mask = <0x04000000 0x00000007>;
 
 	/* SD card default speed (DS) and UHS-I SDR12 mode timing configuration */
 	cdns,phy-dqs-timing-delay-sd-ds = <0x00780000>;
