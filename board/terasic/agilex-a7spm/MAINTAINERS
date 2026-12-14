@@ -1,0 +1,13 @@
+SOCFPGA BOARD
+M:	Ley Foon Tan <ley.foon.tan@intel.com>
+M:	Chee Hong Ang <chee.hong.ang@intel.com>
+S:	Maintained
+F:	board/terasic/agilex-a7spm/
+F:	include/configs/socfpga_agilex_a7spm.h
+F:	configs/socfpga_agilex_atf_defconfig
+F:	configs/socfpga_agilex_a7spm_defconfig
+
+SOCFPGA BOARD WITH VAB
+M:	Siew Chin Lim <elly.siew.chin.lim@intel.com>
+S:	Maintained
+F:	configs/socfpga_agilex_vab_defconfig
